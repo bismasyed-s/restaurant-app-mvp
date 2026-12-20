@@ -1,0 +1,54 @@
+name: Build FeastFlow Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [feastflow-android-demo]
+    paths:
+      - ".github/workflows/build-feastflow-apk.yml"
+      - "app.json"
+      - "src/**"
+      - "App.js"
+      - "package.json"
+      - "package-lock.json"
+
+jobs:
+  android-apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout Android demo branch
+        uses: actions/checkout@v4
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+      - name: Install app packages
+        run: npm ci
+      - name: Generate Android native project
+        run: npx expo prebuild --platform android --non-interactive --no-install
+      - name: Make Gradle executable
+        run: chmod +x android/gradlew
+      - name: Build installable release APK
+        working-directory: android
+        env:
+          EXPO_OFFLINE: "1"
+          NODE_ENV: production
+        run: ./gradlew assembleRelease --no-daemon --stacktrace
+      - name: Upload Android APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: FeastFlow-Android-Demo-APK
+          path: android/app/build/outputs/apk/release/*.apk
+          if-no-files-found: error
+          retention-days: 14
