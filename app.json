@@ -4,17 +4,17 @@
     "slug": "feastflow-android-demo",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/feastflow-icon.png",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#C62828",
-        "foregroundImage": "./assets/feastflow-foreground.png",
-        "backgroundImage": "./assets/feastflow-background.png",
-        "monochromeImage": "./assets/feastflow-monochrome.png"
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "package": "com.bismasyed.feastflow.demo",
       "versionCode": 1
