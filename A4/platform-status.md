@@ -5,7 +5,7 @@ Updated: 20 December 2026 (Pakistan time)
 | Platform | Status supported by provided screenshots | What is still unverified or missing |
 |---|---|---|
 | PeoplePerHour | Account Created and Application Complete both have check marks. Site then shows step 3 **Membership Payment**, "Choose a membership" and "Continue to payment." | No confirmed approval or free access to sending proposals. Membership not purchased. Original screenshot provided by student in chat; needs uploading as actual evidence. |
-| Freelancer.com | Logged-in account and the "Browse Projects" page were visible; screenshot shows the account signed in. | Freelancer profile details, portfolio item and any submitted bids have not been verified. Original screenshot provided in chat; needs uploading as evidence. |
+| Freelancer.com | Signed-in account and profile confirmed in screenshots. A screenshot of the success popup explicitly says **"Congratulations on publishing your portfolio item!"** on 20 December 2026. The published item is for the separate FeastFlow restaurant app. | Upload the genuine success screenshot and a screenshot of the public portfolio item. Freelancer bid submissions remain unverified. The A4 requirement to use the actual A3 customer app is still unresolved pending instructor approval. |
 | Upwork | No evidence supplied yet. | Full profile, portfolio, proposals, screenshots. |
 | Truelancer | No evidence supplied yet. | Full profile, portfolio, proposals, screenshots. |
 
