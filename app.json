@@ -1,27 +1,30 @@
 {
   "expo": {
-    "name": "restaurant-app-mvp",
-    "slug": "restaurant-app-mvp",
+    "name": "FeastFlow",
+    "slug": "feastflow-android-demo",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/feastflow-icon.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+        "backgroundColor": "#C62828",
+        "foregroundImage": "./assets/feastflow-foreground.png",
+        "backgroundImage": "./assets/feastflow-background.png",
+        "monochromeImage": "./assets/feastflow-monochrome.png"
+      },
+      "package": "com.bismasyed.feastflow.demo",
+      "versionCode": 1
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
       "expo-status-bar"
-    ]
+    ],
+    "description": "FeastFlow Android restaurant ordering and table reservation offline demonstration"
   }
 }
