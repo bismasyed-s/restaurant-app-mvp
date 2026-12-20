@@ -4,12 +4,8 @@
 **Possible headline:** React Native and Expo Mobile App Developer | Node.js APIs  
 **GitHub:** https://github.com/bismasyed-s
 
-## Bio starting points — rewrite in your own words (assignment requires 4-6 lines authored by you)
-I build React Native mobile application prototypes using Expo.  
-I have connected mobile interfaces to a Node.js/Express API and MongoDB.  
-My recent restaurant app demonstrates ordering, tracking and reservations.  
-I am comfortable with small app features, UI updates, and API integrations.  
-I study Mobile Application Development at Abasyn University Islamabad Campus.
+## Bio
+I am a Mobile Application Development student at Abasyn University, Islamabad Campus, with hands-on experience in developing mobile application prototypes using React Native and Expo. I have experience integrating mobile interfaces with Node.js, Express.js, and MongoDB. My recent restaurant application showcases features such as order placement, order tracking, and table reservations. My skills include mobile UI development, feature implementation, API integration, and application enhancement.
 
 Only include technologies you have genuinely used.
 
