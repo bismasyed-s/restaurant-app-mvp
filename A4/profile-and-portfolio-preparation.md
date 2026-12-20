@@ -7,7 +7,6 @@
 ## Bio
 I am a Mobile Application Development student at Abasyn University, Islamabad Campus, with hands-on experience in developing mobile application prototypes using React Native and Expo. I have experience integrating mobile interfaces with Node.js, Express.js, and MongoDB. My recent restaurant application showcases features such as order placement, order tracking, and table reservations. My skills include mobile UI development, feature implementation, API integration, and application enhancement.
 
-Only include technologies you have genuinely used.
 
 ## Portfolio entry idea to personalize
 **FeastFlow - Restaurant Ordering and Reservation App**
