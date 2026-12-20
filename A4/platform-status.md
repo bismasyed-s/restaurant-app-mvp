@@ -18,3 +18,16 @@ Gumroad publication of FeastFlow is a separate product-listing task and does not
 **Add evidence:** Upload authentic PeoplePerHour payment-page screenshot under `A4/profiles/peopleperhour-payment-restriction.webp`, and genuine Freelancer.com screenshot under `A4/profiles/freelancer-account-created.webp`. Further screenshots must reflect real completion statuses.
 
 **Submission deadline:** 20 December 2026; commits after the deadline are not counted by the assignment.
+
+## Upwork visual evidence - December 20, 2026
+
+Two actual screenshots supplied by the student have been collected into a single, clearly captioned evidence image named `Upwork_Account_Restriction_Combined_Evidence.png`. The original screenshots are also available as `01_Upwork_Connects_Purchase_Screen.png` and `02_Upwork_Zero_Connects_Account_Setup.png`.
+
+- The first screen shows a paid starter pack ($15 / 100 Connects).
+- The second screen shows **Available Connects: 0**, the example job requiring **9 Connects**, and the account-setup blocker.
+- The student confirms that **Finish account setup** routes to the Connects-purchase page.
+- The screenshots do **not** establish that a paid subscription is mandatory for every freelancer; they establish the barrier encountered on this account.
+- This documentation does not claim that any Upwork proposal was sent or that payment was made.
+
+**Attachment status:** The combined screenshot and originals are ready for GitHub upload, but the connected GitHub editing interface currently supports text files only. The binary images must still be uploaded to `A4/profiles/` to become actual repository attachments; don't treat the filenames in this document as proof that they are already committed.
+
