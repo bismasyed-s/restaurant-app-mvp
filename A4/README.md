@@ -25,7 +25,10 @@ See [send-log.md](send-log.md) - 20 clearly marked pending rows, **not** proof o
 ## Permission
 The business owner's dated written permission for using their name and application must be placed in `../permission/`. If it has not been granted, all business names/logos must be anonymized in public app, screenshots and README, and this should be explained in the main README.
 
-## Portfolio subject
+## A3 project clarification (important)
+The student has two different projects: a separate app built for an actual customer, and the FeastFlow restaurant demonstration app shown in this repository. Assignment 4 asks specifically for the customer's A3 project and the real owner's written permission. **FeastFlow should not be represented as the A3 client app without the instructor's approval.** The A3 customer app's repository, business information and permission have not yet been provided.
+
+## Other available portfolio prototype (not automatically valid for A4)
 FeastFlow Restaurant App MVP - a React Native/Expo mobile app prototype, backed by Express/Node.js and MongoDB, demonstrating menus, cart and orders, order tracking, reservations, customer login and manager-side features. Demo/code: https://github.com/bismasyed-s/restaurant-app-mvp
 
 ## Academic integrity and safety
