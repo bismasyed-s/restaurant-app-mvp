@@ -23,7 +23,7 @@ export default function OrderTrackingScreen({ route }) {
     let isActive = true;
     const loadMyOrder = async () => {
       try {
-        const orders = await apiRequest('/api/orders/my');
+        const orders = await apiRequest('/api/orders/mine');
         const current = orders.find((item) => item._id === orderId);
         if (!current) throw new Error('This order could not be found.');
         if (isActive) {
