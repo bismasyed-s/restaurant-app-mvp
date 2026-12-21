@@ -1,7 +1,7 @@
 import React, { createContext, useEffect, useState } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Platform } from 'react-native';
-import { getToken, setToken, clearToken } from '../api/tokenStorage';
+import { getToken, setToken as storeToken, clearToken } from '../api/tokenStorage';
 import { setSessionExpiredHandler } from '../api/client';
 
 export const AuthContext = createContext(null);
@@ -49,7 +49,7 @@ export function AuthProvider({ children }) {
 
   // This function stores the server token and public profile after login or signup.
   const login = async (nextToken, nextUser) => {
-    await setToken(nextToken);
+    await storeToken(nextToken);
     if (Platform.OS !== 'web') await AsyncStorage.setItem('restaurant-app-user', JSON.stringify(nextUser));
     setToken(nextToken);
     setUser(nextUser);
@@ -59,7 +59,8 @@ export function AuthProvider({ children }) {
   const logout = async () => {
     setToken(null);
     setUser(null);
-    await AsyncStorage.multiRemove(['restaurant-app-token', 'restaurant-app-user']);
+    await clearToken();
+    if (Platform.OS !== 'web') await AsyncStorage.removeItem('restaurant-app-user');
   };
 
   return (
