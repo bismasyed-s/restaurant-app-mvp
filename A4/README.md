@@ -39,3 +39,10 @@ FeastFlow Restaurant App MVP - a React Native/Expo mobile app prototype, backed 
 
 ## Academic integrity and safety
 Write every proposal personally for a real job. Use free bids only. Do not falsify platform activity or copy-paste fully AI-generated proposals. Do not share personal IDs, bank credentials or passwords with clients. The assignment requires twenty proposals in total, substituting another free platform if any platform's free bids are exhausted.
+
+## LinkedIn profile (27 December 2026)
+- Existing profile updated: https://www.linkedin.com/in/bisma-syed-077219244/
+- Headline, About, and React Native/JavaScript/Node.js/MongoDB/Mobile Application Development skills saved.
+- Restaurant App MVP Projects section **not yet published**; LinkedIn Services setup not completed.
+- No LinkedIn job applications submitted or counted toward the A4 20-proposal requirement.
+- Screenshot of the updated profile must still be captured and uploaded.
