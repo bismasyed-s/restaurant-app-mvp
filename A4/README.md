@@ -5,7 +5,7 @@ GitHub: https://github.com/bismasyed-s
 Mobile app repo: https://github.com/bismasyed-s/restaurant-app-mvp  
 Submission deadline: December 20, 2026
 
-**Evidence status:** Submission folder prepared. This README DOES NOT claim the four profiles, portfolios, 20 proposals or client permission have been completed. Authentic evidence must still be added.
+**Evidence status (reviewed 27 December 2026):** Five authentic Freelancer.com submitted-proposal screenshots were supplied earlier and documented in `send-log.md`, but their image files still require uploading to this repository. No additional platform submissions or client permission have been independently verified. The 20-proposal target is not yet met. The instructor reportedly permits late work; commit dates remain accurate.
 
 ## Four profile links (replace after signup)
 - PeoplePerHour: NOT PROVIDED
@@ -20,7 +20,10 @@ Submission deadline: December 20, 2026
 - `bid_balances/`: free-bid exhaustion balance screenshots, if applicable.
 
 ## Send log
-See [send-log.md](send-log.md) - 20 clearly marked pending rows, **not** proof of actual submissions. Fill only after real proposals are sent.
+See [send-log.md](send-log.md): five Freelancer.com submissions documented from actual earlier screenshots; 15 other rows not yet evidenced. The screenshots still need to be uploaded. Only update status after real bids have been sent.
+
+## Portfolio copy
+See [portfolio-copy.md](portfolio-copy.md) for accurate reusable profile text and Restaurant App prototype descriptions for Truelancer, goLance, LinkedIn, and Fiverr. These are drafts, not evidence that any profile or portfolio was updated.
 
 ## Permission
 The business owner's dated written permission for using their name and application must be placed in `../permission/`. If it has not been granted, all business names/logos must be anonymized in public app, screenshots and README, and this should be explained in the main README.
