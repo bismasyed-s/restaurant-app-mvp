@@ -46,3 +46,6 @@ Write every proposal personally for a real job. Use free bids only. Do not falsi
 - Restaurant App MVP Projects section **not yet published**; LinkedIn Services setup not completed.
 - No LinkedIn job applications submitted or counted toward the A4 20-proposal requirement.
 - Screenshot of the updated profile must still be captured and uploaded.
+
+## LinkedIn job tracker evidence (27 December 2026)
+[LinkedIn applied tracker evidence](linkedin-job-tracker-evidence.md) records five entries in LinkedIn's Applied category: Tether.io, Urbon Tech, Arbisoft, DawnTech and Systems Ltd. The user's original screenshot is included in the updated Word evidence package but binary images still require manual upload to GitHub. These are LinkedIn-tracked job applications; only 10 freelance proposals (5 Freelancer.com and 5 Truelancer) are independently evidenced, and LinkedIn entries should not be conflated with freelance proposals without instructor confirmation.
