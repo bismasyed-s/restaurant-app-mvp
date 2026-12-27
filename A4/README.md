@@ -5,7 +5,7 @@ GitHub: https://github.com/bismasyed-s
 Mobile app repo: https://github.com/bismasyed-s/restaurant-app-mvp  
 Submission deadline: December 20, 2026
 
-**Evidence status (reviewed 27 December 2026):** Five authentic Freelancer.com submitted-proposal screenshots were supplied earlier and documented in `send-log.md`, but their image files still require uploading to this repository. No additional platform submissions or client permission have been independently verified. The 20-proposal target is not yet met. The instructor reportedly permits late work; commit dates remain accurate.
+**Evidence status (reviewed 27 December 2026):** Ten authentic submitted-proposal screenshots have been supplied: five Freelancer.com submissions and five Truelancer submissions. All ten entries are recorded in `send-log.md`, but binary screenshot files still need to be uploaded to this repository. The original 20-proposal target is not yet met. The instructor reportedly accepts late work; commit dates remain accurate.
 
 ## Four profile links (replace after signup)
 - PeoplePerHour: NOT PROVIDED
@@ -20,7 +20,10 @@ Submission deadline: December 20, 2026
 - `bid_balances/`: free-bid exhaustion balance screenshots, if applicable.
 
 ## Send log
-See [send-log.md](send-log.md): five Freelancer.com submissions documented from actual earlier screenshots; 15 other rows not yet evidenced. The screenshots still need to be uploaded. Only update status after real bids have been sent.
+See [send-log.md](send-log.md): five Freelancer.com and five Truelancer submissions documented from genuine screenshots; ten other proposals not yet evidenced. The binary screenshot files still need to be uploaded to `proposals/`. Only update status after real bids have been sent.
+
+## Submitted Truelancer proposals
+The Truelancer portfolio was publicly verified at: https://www.truelancer.com/portfolio/restaurant-app-mvp-react-native-and-expo-345616 . See [truelancer-submission-evidence.md](truelancer-submission-evidence.md) for five real proposal records, amounts and expected evidence image filenames.
 
 ## Portfolio copy
 See [portfolio-copy.md](portfolio-copy.md) for accurate reusable profile text and Restaurant App prototype descriptions for Truelancer, goLance, LinkedIn, and Fiverr. These are drafts, not evidence that any profile or portfolio was updated.
