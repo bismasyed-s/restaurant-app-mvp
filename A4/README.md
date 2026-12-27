@@ -1,51 +1,73 @@
-# Assignment 4 - Freelancing Profiles and Proposals (Fall 2026)
+# Assignment 04 — Freelancing Profiles and Proposals
 
-Student: Bisma Syed  
-GitHub: https://github.com/bismasyed-s  
-Mobile app repo: https://github.com/bismasyed-s/restaurant-app-mvp  
-Submission deadline: December 20, 2026
+**Student:** Bisma Syed  
+**Course:** Mobile Application Development (Fall 2026)  
+**Instructor:** Dr. Sadaf Tanvir | Abasyn University Islamabad  
+**Project repository:** https://github.com/bismasyed-s/restaurant-app-mvp
 
-**Evidence status (reviewed 27 December 2026):** Ten authentic submitted-proposal screenshots have been supplied: five Freelancer.com submissions and five Truelancer submissions. All ten entries are recorded in `send-log.md`, but binary screenshot files still need to be uploaded to this repository. The original 20-proposal target is not yet met. The instructor reportedly accepts late work; commit dates remain accurate.
+## Evidence summary — 28 December 2026
 
-## Four profile links (replace after signup)
-- PeoplePerHour: NOT PROVIDED
-- Freelancer.com: NOT PROVIDED
-- Upwork: NOT PROVIDED
-- Truelancer: NOT PROVIDED
+| Site | Recorded evidence | What is confirmed |
+|---|---|---|
+| Freelancer.com | 5 individual genuine proposal screenshots | 5 submitted proposals |
+| Truelancer | 5 individual genuine proposal screenshots | 5 submitted proposals |
+| LinkedIn | Job Tracker / Applied: 5 | 5 tracked applications; individual submission receipts not shown |
+| goLance | Jobs Applied: 5 | 5 applications recorded; site warns **one proposal is not visible** pending requirements |
+| Upwork | Zero Connects / Buy Connects screenshot | Application restricted by cost; no paid bid |
+| PeoplePerHour | Payment/membership restriction screenshot | No paid bid |
 
-## Screenshots to add
-- `profiles/`: screenshots of all four complete freelancer profiles.
-- `portfolio/`: four portfolio-item captures; each platform portfolio should display 3-4 screenshots of the app running on a phone.
-- `proposals/`: authentic evidence screenshots for each proposal actually sent.
-- `bid_balances/`: free-bid exhaustion balance screenshots, if applicable.
+**20 platform entries are documented overall, but only 10 freelance proposals have individual submission evidence.** The LinkedIn entries and the goLance pending-requirements entry must not be presented as fully confirmed qualifying freelance proposals unless instructor requirements and submission visibility are satisfied.
 
-## Send log
-See [send-log.md](send-log.md): five Freelancer.com and five Truelancer submissions documented from genuine screenshots; ten other proposals not yet evidenced. The binary screenshot files still need to be uploaded to `proposals/`. Only update status after real bids have been sent.
+## A4 screenshot folder layout
 
-## Submitted Truelancer proposals
-The Truelancer portfolio was publicly verified at: https://www.truelancer.com/portfolio/restaurant-app-mvp-react-native-and-expo-345616 . See [truelancer-submission-evidence.md](truelancer-submission-evidence.md) for five real proposal records, amounts and expected evidence image filenames.
+All **20 genuine screenshots** and the final **15-page Word report** have been assembled in the downloadable ZIP named **A4_Bisma_Syed_Final_Evidence_Upload_Package.zip**. **The ZIP and its binary screenshots still need to be copied/pushed into this GitHub repo; text links below are the target paths, not proof that binary files have already been pushed.** After upload, these links become live:
 
-## Portfolio copy
-See [portfolio-copy.md](portfolio-copy.md) for accurate reusable profile text and Restaurant App prototype descriptions for Truelancer, goLance, LinkedIn, and Fiverr. These are drafts, not evidence that any profile or portfolio was updated.
+### Profiles (4)
+- [Freelancer.com profile](profiles/01_Freelancer_Profile.webp)
+- [Truelancer profile](profiles/02_Truelancer_Profile.webp)
+- [LinkedIn profile](profiles/03_LinkedIn_Profile.webp)
+- [goLance profile and published portfolio](profiles/04_goLance_Profile_and_Portfolio.webp)
 
-## Permission
-The business owner's dated written permission for using their name and application must be placed in `../permission/`. If it has not been granted, all business names/logos must be anonymized in public app, screenshots and README, and this should be explained in the main README.
+### Portfolio (1)
+- [LinkedIn Restaurant App MVP Projects entry](portfolio/01_LinkedIn_Restaurant_Project.webp)
+- [Published Truelancer restaurant-app portfolio](https://www.truelancer.com/portfolio/restaurant-app-mvp-react-native-and-expo-345616)
+- [Restaurant App MVP repository](https://github.com/bismasyed-s/restaurant-app-mvp)
 
-## A3 project clarification (important)
-The student has two different projects: a separate app built for an actual customer, and the FeastFlow restaurant demonstration app shown in this repository. Assignment 4 asks specifically for the customer's A3 project and the real owner's written permission. **FeastFlow should not be represented as the A3 client app without the instructor's approval.** The A3 customer app's repository, business information and permission have not yet been provided.
+### Freelancer.com / Truelancer proposals (10)
+- [01 Mobile Sales App](proposals/01_Mobile_Sales_App_Development.webp)
+- [02 Quickmart Q SOKO testing](proposals/02_Quickmart_Q_SOKO_Testing.webp)
+- [03 IJ7 GAME website](proposals/03_IJ7_GAME_Website.webp)
+- [04 Wet Check migration](proposals/04_Wet_Check_Base44_Migration.webp)
+- [05 Lifestyle, Health and Travel App](proposals/05_Lifestyle_Health_Travel_App.webp)
+- [06 Truelancer React Native bug fix](proposals/06_Truelancer_React_Native_Bug_Fix.webp)
+- [07 Truelancer Online Food Delivery App](proposals/07_Truelancer_Online_Food_Delivery.webp)
+- [08 Truelancer Figma Android UI](proposals/08_Truelancer_Figma_Android_UI.webp)
+- [09 Truelancer Cafe Online Ordering](proposals/09_Truelancer_Cafe_Ordering.webp)
+- [10 Truelancer Android App Testing](proposals/10_Truelancer_Android_App_Testing.webp)
 
-## Other available portfolio prototype (not automatically valid for A4)
-FeastFlow Restaurant App MVP - a React Native/Expo mobile app prototype, backed by Express/Node.js and MongoDB, demonstrating menus, cart and orders, order tracking, reservations, customer login and manager-side features. Demo/code: https://github.com/bismasyed-s/restaurant-app-mvp
+### Applied-job dashboards (2)
+- [LinkedIn Applied: 5](job_trackers/01_LinkedIn_Applied_5.webp)
+- [goLance Jobs Applied: 5, one not visible](job_trackers/02_goLance_Applied_5.webp)
 
-## Academic integrity and safety
-Write every proposal personally for a real job. Use free bids only. Do not falsify platform activity or copy-paste fully AI-generated proposals. Do not share personal IDs, bank credentials or passwords with clients. The assignment requires twenty proposals in total, substituting another free platform if any platform's free bids are exhausted.
+### Payment restrictions (3)
+- [Upwork zero Connects](bid_balances/01_Upwork_Zero_Connects.webp)
+- [Upwork purchase Connects](bid_balances/02_Upwork_Buy_Connects.webp)
+- [PeoplePerHour paid option](bid_balances/03_PeoplePerHour_Payment.webp)
 
-## LinkedIn profile (27 December 2026)
-- Existing profile updated: https://www.linkedin.com/in/bisma-syed-077219244/
-- Headline, About, and React Native/JavaScript/Node.js/MongoDB/Mobile Application Development skills saved.
-- Restaurant App MVP Projects section **not yet published**; LinkedIn Services setup not completed.
-- No LinkedIn job applications submitted or counted toward the A4 20-proposal requirement.
-- Screenshot of the updated profile must still be captured and uploaded.
+### Final report and logs
+- [Final Word assignment (binary upload pending)](reports/Assignment_04_Bisma_Syed_Final.docx)
+- [Final 20-entry status log](FINAL_SEND_LOG.md)
+- [Detailed 10 genuine proposal log](send-log.md)
+- [goLance application status](golance-profile-and-application-status.md)
+- [LinkedIn applied tracker notes](linkedin-job-tracker-evidence.md)
 
-## LinkedIn job tracker evidence (27 December 2026)
-[LinkedIn applied tracker evidence](linkedin-job-tracker-evidence.md) records five entries in LinkedIn's Applied category: Tether.io, Urbon Tech, Arbisoft, DawnTech and Systems Ltd. The user's original screenshot is included in the updated Word evidence package but binary images still require manual upload to GitHub. These are LinkedIn-tracked job applications; only 10 freelance proposals (5 Freelancer.com and 5 Truelancer) are independently evidenced, and LinkedIn entries should not be conflated with freelance proposals without instructor confirmation.
+## Active profiles
+- Truelancer: https://www.truelancer.com/freelancer/bisma8
+- LinkedIn: https://www.linkedin.com/in/bisma-syed-077219244/
+- goLance: https://golance.com/freelancer/bisma.bisma/?edit=false
+
+## Permission and A3 clarification
+The **Restaurant App MVP is an academic prototype**, not a paid-business app or verified A3 client deliverable. The user has a separate A3 business app. Actual dated written permission to use the A3 business owner's name and app is **not provided**; see [permission/README.md](../permission/README.md). Do not represent the academic restaurant prototype as the real A3 client's app.
+
+## How to finish the GitHub binary upload
+Download and extract **A4_Bisma_Syed_Final_Evidence_Upload_Package.zip** supplied in ChatGPT. Open the local `restaurant-app-mvp` repository in GitHub Desktop, copy **the ZIP's `A4/` files and subfolders** into your local repo's `A4/` directory (merge existing files), then **Commit to main** and **Push origin**. This uploads all authentic original screenshots plus the Word report and activates the links above.
