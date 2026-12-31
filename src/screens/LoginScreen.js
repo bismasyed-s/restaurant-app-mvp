@@ -33,6 +33,8 @@ export default function LoginScreen() {
   const [mode, setMode] = useState('login');
   // This state shows or hides the password fields.
   const [showPassword, setShowPassword] = useState(false);
+  // This state shows login errors in web browsers.
+  const [submitError, setSubmitError] = useState('');
   // This state disables another submit while the server is responding.
   const [isSubmitting, setIsSubmitting] = useState(false);
 
@@ -58,18 +60,20 @@ export default function LoginScreen() {
   // This submit callback sends the validated form to the matching server endpoint.
   const handleSubmit = validateAndSubmit(async (formValues) => {
     setIsSubmitting(true);
+    setSubmitError('');
     try {
       const result = await apiRequest(mode === 'login' ? '/api/auth/login' : '/api/auth/register', {
         method: 'POST',
         body: mode === 'login'
           ? { email: formValues.email.trim(), password: formValues.password }
-          : { name: formValues.fullName.trim(), email: formValues.email.trim(), password: formValues.password, role: formValues.role },
+          : { name: formValues.fullName.trim(), email: formValues.email.trim(), password: formValues.password },
       });
       const user = { ...result.user, id: result.user._id, fullName: result.user.name };
       await login(result.token, user);
       reset();
     } catch (error) {
-      Alert.alert(mode === 'login' ? 'Login Failed' : 'Signup Failed', error.message);
+      if (Platform.OS === 'web') setSubmitError(error.message);
+      else Alert.alert(mode === 'login' ? 'Login Failed' : 'Signup Failed', error.message);
     } finally {
       setIsSubmitting(false);
     }
@@ -78,6 +82,7 @@ export default function LoginScreen() {
   // This function changes form mode and clears stale values and validation messages.
   const switchMode = (newMode) => {
     setMode(newMode);
+    setSubmitError('');
     reset();
   };
   return (
@@ -215,7 +220,7 @@ export default function LoginScreen() {
           )}
 
           {/* Role Selector (Signup mode only) */}
-          {mode === 'signup' && (
+          {false && mode === 'signup' && (
             <View style={styles.fieldContainer}>
               <Text style={styles.label}>Select Your Role</Text>
               <View style={styles.roleContainer}>
@@ -257,6 +262,8 @@ export default function LoginScreen() {
               </View>
             </View>
           )}
+
+          {!!submitError && <Text style={styles.errorText}>{submitError}</Text>}
 
           {/* Submit Button with ActivityIndicator */}
           <TouchableOpacity

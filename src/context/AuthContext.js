@@ -1,5 +1,8 @@
 import React, { createContext, useEffect, useState } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { Platform } from 'react-native';
+import { getToken, setToken as storeToken, clearToken } from '../api/tokenStorage';
+import { setSessionExpiredHandler } from '../api/client';
 
 export const AuthContext = createContext(null);
 
@@ -16,16 +19,15 @@ export function AuthProvider({ children }) {
     let isActive = true;
     const restoreLogin = async () => {
       try {
-        const [[, savedToken], [, savedUser]] = await AsyncStorage.multiGet([
-          'restaurant-app-token',
-          'restaurant-app-user',
-        ]);
+        const savedToken = await getToken();
+        const savedUser = Platform.OS === 'web' ? null : await AsyncStorage.getItem('restaurant-app-user');
         if (isActive && savedToken && savedUser) {
           setToken(savedToken);
           setUser(JSON.parse(savedUser));
         }
       } catch (error) {
-        await AsyncStorage.multiRemove(['restaurant-app-token', 'restaurant-app-user']);
+        await clearToken();
+        if (Platform.OS !== 'web') await AsyncStorage.removeItem('restaurant-app-user');
       } finally {
         if (isActive) setIsLoading(false);
       }
@@ -34,12 +36,21 @@ export function AuthProvider({ children }) {
     return () => { isActive = false; };
   }, []);
 
+  // This effect directs expired API sessions back to the login screen.
+  useEffect(() => {
+    setSessionExpiredHandler(() => {
+      setToken(null);
+      setUser(null);
+      clearToken().catch(() => {});
+      if (Platform.OS !== 'web') AsyncStorage.removeItem('restaurant-app-user').catch(() => {});
+    });
+    return () => setSessionExpiredHandler(null);
+  }, []);
+
   // This function stores the server token and public profile after login or signup.
   const login = async (nextToken, nextUser) => {
-    await AsyncStorage.multiSet([
-      ['restaurant-app-token', nextToken],
-      ['restaurant-app-user', JSON.stringify(nextUser)],
-    ]);
+    await storeToken(nextToken);
+    if (Platform.OS !== 'web') await AsyncStorage.setItem('restaurant-app-user', JSON.stringify(nextUser));
     setToken(nextToken);
     setUser(nextUser);
   };
@@ -48,7 +59,8 @@ export function AuthProvider({ children }) {
   const logout = async () => {
     setToken(null);
     setUser(null);
-    await AsyncStorage.multiRemove(['restaurant-app-token', 'restaurant-app-user']);
+    await clearToken();
+    if (Platform.OS !== 'web') await AsyncStorage.removeItem('restaurant-app-user');
   };
 
   return (

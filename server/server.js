@@ -11,6 +11,7 @@ app.get('/api/health', (req, res) => res.status(200).json({ status: 'ok', time: 
 app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/menu', require('./routes/menuRoutes'));
 app.use('/api/orders', require('./routes/orderRoutes'));
+app.use('/api/news', require('./routes/newsRoutes'));
 app.use('/api/reservations', require('./routes/reservationRoutes'));
 app.use('/api/tables', require('./routes/tableRoutes'));
 
